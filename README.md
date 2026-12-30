@@ -51,6 +51,6 @@
 
 「ヘルプ」→「ライセンスを表示」から、部品とライセンスの対応表、著作権表示索引、ビルド手順、配布ファイルのSHA-256一覧も確認できます。
 
-## サポート連絡先
-メール : masatech.dev.lab@gmail.com
+## サポート連絡先  
+メール : masatech.dev.lab@gmail.com  
 ブログ : https://masatech.hatenablog.jp/
