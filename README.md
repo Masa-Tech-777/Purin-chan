@@ -53,4 +53,14 @@
 
 ## サポート連絡先  
 メール : masatech.dev.lab@gmail.com  
-ブログ : https://masatech.hatenablog.jp/
+ブログ : https://masatech.hatenablog.jp/  
+
+## 開発チームより
+
+**楽しくなければ、ものづくりではない！**
+
+パッと見て可愛い。一目見て操作がわかる。
+
+真昼・スピカ・イタチ（まさTech!!）
+
+🍮ヽ(≧∇≦)人(≧∇≦)ﾉ🍮
