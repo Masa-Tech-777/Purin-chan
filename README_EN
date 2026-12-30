@@ -1,0 +1,57 @@
+# Purin Kurukuru Mouse v1.0.0
+
+[日本語](README.md) | [English](README_EN.md)
+
+Use the side buttons on a five-button mouse for vertical and horizontal scrolling and to open registered apps and folders. This is freeware for Windows 11 x64.
+
+[Download the latest release (GitHub Releases)](https://github.com/Masa-Tech-777/Purin-chan/releases)
+
+## Getting started
+
+1. If an older version is running, exit it from the notification area.
+2. Place `PurinKurukuruMouse_v1.0.0.exe` in a folder where you intend to keep it, and run it.
+3. Double-click the notification area icon with the left mouse button to open settings, or right-click it to open the tray menu.
+
+To carry over settings, exit the old version and copy `PurinVertical.ini` and `PurinLauncher.ini` to the same folder as the new EXE.
+
+## Scrolling and launcher
+
+- Use the side buttons for vertical scrolling, or hold Ctrl while using the side buttons for horizontal scrolling. You can reverse the directions and adjust the maximum scrolling speed when holding a button and the scroll distance for a short press. Ctrl + mouse wheel retains its normal behavior in each application.
+- The launcher supports up to 10 items in total, including apps and folders. In Register/Edit (「登録・変更」), choose Select EXE (「EXEを選ぶ」) or Select Folder (「フォルダーを選ぶ」). Folders are shown with caramel- and custard-colored icons and open in File Explorer. You can also open a saved item by double-clicking its row in launcher settings.
+- If a registered folder cannot be found, a dialog displays its original path. Use Register/Edit to select its new location.
+- To open the launcher, hold Shift and press and release the configured side button. Use the mouse wheel to select an item, then release Shift and press a side button once, or left-click the item to open it. Press Esc or switch to another window to close the launcher.
+- Alternatively, select Side buttons 4 + 5 together (「サイドボタン4＋5を同時押し」) in launcher settings. With no modifier keys held, press both buttons within 80 ms and release both to open the launcher. Holding a single side button starts vertical scrolling after the approximately 80 ms detection window. Shift + side button is the default.
+- To open the launcher using the keyboard, enable the Ctrl+Alt+L option in launcher settings. It is off by default. Once the launcher is open, use the Up and Down arrow keys to select an item and Enter to open it.
+- If a selected app requires administrator privileges, Windows displays a User Account Control (UAC) prompt. Approving the prompt launches the app; canceling it cancels the launch.
+
+## Startup
+
+In the upper-left Settings menu (「設定」), choose Register at startup (「スタートアップに登録」) to launch the app the next time you sign in to Windows. This applies to the current user and does not require administrator privileges.
+
+To disable automatic startup, choose Remove startup registration (「スタートアップ登録を解除」). If you move the EXE, run it from its new location and register it again.
+
+## Help
+
+- Quick-start guide (「簡単な使い方」): View scrolling and launcher instructions.
+- View licenses (「ライセンスを表示」): Read the application's usage terms and third-party licenses within the app.
+- About: View the current version and runtime environment.
+- Check for the latest version (「最新バージョンを確認」): Check public releases on GitHub. If a newer version is available, the app displays its version number and a button to open the release page.
+
+## Emergency stop and sleep recovery
+
+Continuous side-button scrolling stops after 15 seconds. For an emergency stop, press Ctrl+Alt+F11 or choose Emergency stop and exit (「緊急停止して終了」) from the tray menu. Run the EXE again to resume after an emergency stop.
+
+When Windows enters sleep mode, input processing stops. When the app detects that Windows has resumed, it restarts input processing using the saved settings. Held-button states and launcher selection states are reset.
+
+## Licenses and releases
+
+The application's usage terms and third-party licenses are provided in `LICENSE.txt`, `THIRD_PARTY_NOTICES.txt`, and the `licenses` folder. `BUILD_INFO.txt` lists the versions used for the build, and the `third-party-source` folder contains third-party source code.
+
+[GitHub releases](https://github.com/Masa-Tech-777/Purin-chan/releases)
+
+The in-app license viewer, available under Help > View licenses, also includes a component-to-license map, copyright notice index, build instructions, and a list of SHA-256 checksums for distributed files.
+
+## Support and contact information
+
+Email: masatech.dev.lab@gmail.com  
+Blog: https://masatech.hatenablog.jp/
