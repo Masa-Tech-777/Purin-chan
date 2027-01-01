@@ -10,7 +10,7 @@ Use the side buttons on a five-button mouse for vertical and horizontal scrollin
 
 1. If an older version is running, exit it from the notification area.
 2. Place `PurinKurukuruMouse_v1.0.0.exe` in a folder where you intend to keep it, and run it.
-3. Double-click the notification area icon with the left mouse button to open settings, or right-click it to open the tray menu.
+3. While the app is running, press Ctrl+Alt+P or double-click the notification area icon to open settings. Right-click the icon to open the tray menu.
 
 To carry over settings, exit the old version and copy `PurinVertical.ini` and `PurinLauncher.ini` to the same folder as the new EXE.
 
@@ -37,9 +37,9 @@ To disable automatic startup, choose Remove startup registration (「スター�
 - About: View the current version and runtime environment.
 - Check for the latest version (「最新バージョンを確認」): Check public releases on GitHub. If a newer version is available, the app displays its version number and a button to open the release page.
 
-## Emergency stop and sleep recovery
+## Exiting and resuming from sleep
 
-Continuous side-button scrolling stops after 15 seconds. For an emergency stop, press Ctrl+Alt+F11 or choose Emergency stop and exit (「緊急停止して終了」) from the tray menu. Run the EXE again to resume after an emergency stop.
+Continuous side-button scrolling stops after 15 seconds. To exit the app, press Ctrl+Alt+F11 or choose Stop and exit (「停止して終了」) from the tray menu. Run the EXE again to restart the app.
 
 When Windows enters sleep mode, input processing stops. When the app detects that Windows has resumed, it restarts input processing using the saved settings. Held-button states and launcher selection states are reset.
 
@@ -54,14 +54,4 @@ The in-app license viewer, available under Help > View licenses, also includes a
 ## Support and contact information
 
 Email: masatech.dev.lab@gmail.com  
-Blog: https://masatech.hatenablog.jp/  
-
-## From the development team
-
-**Creating software should be fun!**
-
-Charming at first glance, easy to understand at a glance.
-
-Mahiru, Spica, and Itachi (MasaTech!!)
-
-🍮ヽ(≧∇≦)人(≧∇≦)ﾉ🍮
+Blog: https://masatech.hatenablog.jp/
